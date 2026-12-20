@@ -1,3 +1,4 @@
-This folder contains the first iteration/version of code for the followign files:
-  - Alfabeto.cc
-  - Makefile
+This folder contains the first iteration/version of code for the following files as uploaded in the repo following these conditions:
+- ONLY completed the encryption method using substitution (NOT permutation)
+- Use of Map (STL data structure) in CjtAlfabetos (Not yet implemented using pointers/dynamic memory)
+
